@@ -4,43 +4,43 @@
   "joueur": "El Segundo",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-11-28T01:14:23",
-  "publie_le": "2026-12-04T05:06:00",
+  "scanne_le": "2026-12-04T05:20:32",
+  "publie_le": "2026-12-04T05:23:20",
   "points_course": null,
   "villes": [
     {
       "nom": "Djo vino I",
       "coordonnees": "[91:22]",
-      "bois": 262160,
-      "vin": 103458,
-      "marbre": 119704,
+      "bois": 168800,
+      "vin": 143485,
+      "marbre": 64100,
       "cristal": 0,
-      "soufre": 120050
+      "soufre": 24100
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 117785,
-      "vin": 8751,
-      "marbre": 0,
+      "bois": 208639,
+      "vin": 39,
+      "marbre": 131286,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 118138,
-      "vin": 6592,
+      "bois": 198896,
+      "vin": 13,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 0
+      "soufre": 119361
     },
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 420,
+      "bois": 13403,
       "vin": 2500,
-      "marbre": 0,
+      "marbre": 839,
       "cristal": 0,
       "soufre": 0
     }
