@@ -5,15 +5,15 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-11-26T01:07:55",
-  "publie_le": "2026-11-28T14:16:34",
+  "publie_le": "2026-12-04T05:06:00",
   "points_course": null,
   "villes": [
     {
       "nom": "Oly City",
       "coordonnees": "[91:22]",
-      "bois": 28652,
+      "bois": 14178,
       "vin": 47723,
-      "marbre": 23146,
+      "marbre": 10666,
       "cristal": 0,
       "soufre": 49145
     },
