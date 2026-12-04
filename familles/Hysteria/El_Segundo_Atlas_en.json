@@ -5,15 +5,15 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-11-28T01:14:23",
-  "publie_le": "2026-11-28T14:16:34",
+  "publie_le": "2026-12-04T05:06:00",
   "points_course": null,
   "villes": [
     {
       "nom": "Djo vino I",
       "coordonnees": "[91:22]",
-      "bois": 266465,
+      "bois": 262160,
       "vin": 103458,
-      "marbre": 122433,
+      "marbre": 119704,
       "cristal": 0,
       "soufre": 120050
     },
@@ -38,7 +38,7 @@
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 1042,
+      "bois": 420,
       "vin": 2500,
       "marbre": 0,
       "cristal": 0,
