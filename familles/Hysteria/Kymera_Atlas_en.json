@@ -5,7 +5,7 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-07T01:00:09",
-  "publie_le": "2026-12-07T01:05:17",
+  "publie_le": "2026-12-07T05:13:01",
   "points_course": null,
   "villes": [
     {
@@ -49,7 +49,7 @@
       "coordonnees": "[89:20]",
       "bois": 196124,
       "vin": 7,
-      "marbre": 216846,
+      "marbre": 81846,
       "cristal": 0,
       "soufre": 0
     }
