@@ -4,44 +4,44 @@
   "joueur": "fritzz",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-07T01:02:26",
-  "publie_le": "2026-12-07T05:13:01",
+  "scanne_le": "2026-12-08T01:01:28",
+  "publie_le": "2026-12-08T01:05:02",
   "points_course": null,
   "villes": [
     {
       "nom": "Oly City",
       "coordonnees": "[91:22]",
-      "bois": 295989,
-      "vin": 186326,
-      "marbre": 166765,
-      "cristal": 43176,
-      "soufre": 172277
+      "bois": 323265,
+      "vin": 206992,
+      "marbre": 299705,
+      "cristal": 65145,
+      "soufre": 188277
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 64074,
+      "bois": 69190,
       "vin": 225,
-      "marbre": 176868,
+      "marbre": 60503,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 37628,
+      "bois": 40091,
       "vin": 36,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 62717
+      "soufre": 49968
     },
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 1,
+      "bois": 25,
       "vin": 2500,
       "marbre": 776,
-      "cristal": 9469,
+      "cristal": 6863,
       "soufre": 0
     }
   ]
