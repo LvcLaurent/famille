@@ -4,36 +4,36 @@
   "joueur": "Zala",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-08T01:00:58",
-  "publie_le": "2026-12-08T05:14:31",
+  "scanne_le": "2026-12-09T01:02:21",
+  "publie_le": "2026-12-09T01:05:15",
   "points_course": null,
   "villes": [
     {
       "nom": "Djo vino II",
       "coordonnees": "[91:22]",
-      "bois": 190834,
-      "vin": 139952,
-      "marbre": 92320,
+      "bois": 227729,
+      "vin": 167742,
+      "marbre": 104546,
       "cristal": 13950,
-      "soufre": 87754
+      "soufre": 98893
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 0,
+      "bois": 8538,
       "vin": 8,
-      "marbre": 0,
+      "marbre": 12765,
       "cristal": 14115,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 0,
+      "bois": 6996,
       "vin": 159,
       "marbre": 0,
       "cristal": 13755,
-      "soufre": 0
+      "soufre": 11631
     }
   ]
 }
