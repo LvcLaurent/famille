@@ -5,7 +5,7 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-09T01:04:15",
-  "publie_le": "2026-12-09T01:05:15",
+  "publie_le": "2026-12-09T23:20:31",
   "points_course": null,
   "villes": [
     {
@@ -22,7 +22,7 @@
       "coordonnees": "[89:20]",
       "bois": 5394,
       "vin": 37,
-      "marbre": 9784,
+      "marbre": 0,
       "cristal": 0,
       "soufre": 0
     },
@@ -33,7 +33,7 @@
       "vin": 33289,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 4959
+      "soufre": 0
     },
     {
       "nom": "ici",
@@ -41,7 +41,7 @@
       "bois": 585,
       "vin": 16000,
       "marbre": 0,
-      "cristal": 2543,
+      "cristal": 0,
       "soufre": 0
     }
   ]
