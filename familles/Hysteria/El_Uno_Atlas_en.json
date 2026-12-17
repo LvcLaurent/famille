@@ -4,44 +4,44 @@
   "joueur": "El Uno",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-11T02:09:02",
-  "publie_le": "2026-12-17T19:37:42",
+  "scanne_le": "2026-12-17T19:51:42",
+  "publie_le": "2026-12-17T19:59:13",
   "points_course": null,
   "villes": [
     {
       "nom": "Brock vin",
       "coordonnees": "[91:22]",
-      "bois": 63906,
-      "vin": 43540,
-      "marbre": 19780,
+      "bois": 294120,
+      "vin": 150071,
+      "marbre": 46780,
       "cristal": 19780,
       "soufre": 19780
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 0,
-      "vin": 12511,
-      "marbre": 12553,
+      "bois": 19963,
+      "vin": 6715,
+      "marbre": 77161,
       "cristal": 7114,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 0,
-      "vin": 11806,
+      "bois": 26420,
+      "vin": 8908,
       "marbre": 0,
       "cristal": 16887,
-      "soufre": 13849
+      "soufre": 33371
     },
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 3587,
+      "bois": 8716,
       "vin": 2500,
       "marbre": 0,
-      "cristal": 53,
+      "cristal": 1103,
       "soufre": 0
     }
   ]
