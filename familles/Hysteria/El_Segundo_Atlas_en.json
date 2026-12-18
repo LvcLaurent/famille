@@ -5,7 +5,7 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-18T01:03:15",
-  "publie_le": "2026-12-18T01:05:33",
+  "publie_le": "2026-12-18T19:38:38",
   "points_course": null,
   "villes": [
     {
@@ -13,7 +13,7 @@
       "coordonnees": "[91:22]",
       "bois": 241065,
       "vin": 190417,
-      "marbre": 63276,
+      "marbre": 61356,
       "cristal": 0,
       "soufre": 24100
     },
@@ -22,7 +22,7 @@
       "coordonnees": "[89:20]",
       "bois": 307522,
       "vin": 9760,
-      "marbre": 114382,
+      "marbre": 0,
       "cristal": 0,
       "soufre": 0
     },
@@ -33,14 +33,14 @@
       "vin": 13,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 153689
+      "soufre": 11689
     },
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 3901,
+      "bois": 3356,
       "vin": 2500,
-      "marbre": 5,
+      "marbre": 0,
       "cristal": 51777,
       "soufre": 0
     }
