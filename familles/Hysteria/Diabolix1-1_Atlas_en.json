@@ -4,24 +4,24 @@
   "joueur": "Diabolix1-1",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-17T19:40:59",
-  "publie_le": "2026-12-17T19:59:13",
+  "scanne_le": "2026-12-18T01:00:20",
+  "publie_le": "2026-12-18T01:05:33",
   "points_course": null,
   "villes": [
     {
       "nom": "marbre",
       "coordonnees": "[92:24]",
-      "bois": 454900,
-      "vin": 81641,
-      "marbre": 268906,
+      "bois": 459606,
+      "vin": 81047,
+      "marbre": 272496,
       "cristal": 0,
       "soufre": 1
     },
     {
       "nom": "Gengar pinard",
       "coordonnees": "[91:22]",
-      "bois": 383173,
-      "vin": 211719,
+      "bois": 391438,
+      "vin": 124097,
       "marbre": 0,
       "cristal": 25540,
       "soufre": 25540
@@ -29,20 +29,20 @@
     {
       "nom": "cristal",
       "coordonnees": "[88:22]",
-      "bois": 377028,
-      "vin": 103492,
+      "bois": 380046,
+      "vin": 102964,
       "marbre": 25960,
-      "cristal": 153053,
+      "cristal": 154848,
       "soufre": 1
     },
     {
       "nom": "souffre",
       "coordonnees": "[90:20]",
-      "bois": 605935,
-      "vin": 4,
-      "marbre": 14033,
+      "bois": 576481,
+      "vin": 36023,
+      "marbre": 7288,
       "cristal": 0,
-      "soufre": 228910
+      "soufre": 223672
     }
   ]
 }
