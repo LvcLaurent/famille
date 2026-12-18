@@ -5,15 +5,15 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-18T01:00:20",
-  "publie_le": "2026-12-18T01:05:33",
+  "publie_le": "2026-12-18T19:38:38",
   "points_course": null,
   "villes": [
     {
       "nom": "marbre",
       "coordonnees": "[92:24]",
-      "bois": 459606,
+      "bois": 413606,
       "vin": 81047,
-      "marbre": 272496,
+      "marbre": 201731,
       "cristal": 0,
       "soufre": 1
     },
@@ -38,7 +38,7 @@
     {
       "nom": "souffre",
       "coordonnees": "[90:20]",
-      "bois": 576481,
+      "bois": 401481,
       "vin": 36023,
       "marbre": 7288,
       "cristal": 0,
