@@ -5,7 +5,7 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-20T01:00:43",
-  "publie_le": "2026-12-20T01:07:42",
+  "publie_le": "2026-12-20T19:40:19",
   "points_course": null,
   "villes": [
     {
@@ -33,7 +33,7 @@
       "vin": 44238,
       "marbre": 4300,
       "cristal": 1730,
-      "soufre": 113008
+      "soufre": 18508
     },
     {
       "nom": "Polis",
