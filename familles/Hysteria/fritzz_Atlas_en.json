@@ -5,13 +5,13 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-21T01:06:24",
-  "publie_le": "2026-12-21T01:08:21",
+  "publie_le": "2026-12-21T19:41:06",
   "points_course": null,
   "villes": [
     {
       "nom": "Oly City",
       "coordonnees": "[91:22]",
-      "bois": 160306,
+      "bois": 159225,
       "vin": 83961,
       "marbre": 49081,
       "cristal": 34656,
@@ -20,16 +20,16 @@
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 52631,
+      "bois": 0,
       "vin": 1425,
-      "marbre": 206088,
+      "marbre": 157230,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 70106,
+      "bois": 0,
       "vin": 36,
       "marbre": 0,
       "cristal": 0,
@@ -38,7 +38,7 @@
     {
       "nom": "Polis",
       "coordonnees": "[94:21]",
-      "bois": 177,
+      "bois": 20,
       "vin": 2500,
       "marbre": 14,
       "cristal": 20783,
