@@ -4,54 +4,54 @@
   "joueur": "Atlas-7440",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-10T01:04:30",
-  "publie_le": "2026-12-20T19:40:19",
+  "scanne_le": "2026-12-21T01:05:09",
+  "publie_le": "2026-12-21T01:08:21",
   "points_course": null,
   "villes": [
     {
       "nom": "vin marcel",
       "coordonnees": "[91:22]",
-      "bois": 920550,
-      "vin": 920549,
-      "marbre": 594212,
+      "bois": 945685,
+      "vin": 945685,
+      "marbre": 593047,
       "cristal": 509374,
       "soufre": 600326
     },
     {
       "nom": "marbre",
       "coordonnees": "[93:20]",
-      "bois": 702556,
+      "bois": 827155,
       "vin": 68,
-      "marbre": 80526,
+      "marbre": 208183,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "cristal",
       "coordonnees": "[92:23]",
-      "bois": 665812,
+      "bois": 801609,
       "vin": 35,
       "marbre": 0,
-      "cristal": 196583,
+      "cristal": 296870,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 329282,
+      "bois": 409741,
       "vin": 65,
-      "marbre": 71294,
+      "marbre": 151441,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 789627,
-      "vin": 80,
+      "bois": 820010,
+      "vin": 84,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 239296
+      "soufre": 342137
     }
   ]
 }
