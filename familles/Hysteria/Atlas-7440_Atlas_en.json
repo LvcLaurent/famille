@@ -4,8 +4,8 @@
   "joueur": "Atlas-7440",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-21T01:05:09",
-  "publie_le": "2026-12-21T19:41:06",
+  "scanne_le": "2026-12-22T01:08:28",
+  "publie_le": "2026-12-22T01:14:03",
   "points_course": null,
   "villes": [
     {
@@ -20,27 +20,27 @@
     {
       "nom": "marbre",
       "coordonnees": "[93:20]",
-      "bois": 827155,
+      "bois": 839509,
       "vin": 68,
-      "marbre": 208183,
+      "marbre": 220296,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "cristal",
       "coordonnees": "[92:23]",
-      "bois": 801609,
+      "bois": 815269,
       "vin": 35,
       "marbre": 0,
-      "cristal": 296870,
+      "cristal": 306600,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 409741,
+      "bois": 417878,
       "vin": 65,
-      "marbre": 151441,
+      "marbre": 159265,
       "cristal": 0,
       "soufre": 0
     },
@@ -51,7 +51,7 @@
       "vin": 84,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 342137
+      "soufre": 353075
     }
   ]
 }
