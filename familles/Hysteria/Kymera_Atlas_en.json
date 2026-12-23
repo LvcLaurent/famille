@@ -4,15 +4,15 @@
   "joueur": "Kymera",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-22T01:00:58",
-  "publie_le": "2026-12-22T19:41:58",
+  "scanne_le": "2026-12-23T01:00:25",
+  "publie_le": "2026-12-23T01:04:53",
   "points_course": null,
   "villes": [
     {
       "nom": "Ark city",
       "coordonnees": "[91:22]",
-      "bois": 343482,
-      "vin": 230547,
+      "bois": 384103,
+      "vin": 255243,
       "marbre": 0,
       "cristal": 0,
       "soufre": 0
@@ -20,36 +20,36 @@
     {
       "nom": "Polis",
       "coordonnees": "[92:22]",
-      "bois": 149799,
-      "vin": 33838,
-      "marbre": 383581,
-      "cristal": 255171,
-      "soufre": 284903
+      "bois": 149277,
+      "vin": 33566,
+      "marbre": 356658,
+      "cristal": 231893,
+      "soufre": 259115
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 227492,
+      "bois": 232541,
       "vin": 24457,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 0
+      "soufre": 16615
     },
     {
       "nom": "Cristal1",
       "coordonnees": "[94:21]",
-      "bois": 664510,
-      "vin": 22399,
+      "bois": 680045,
+      "vin": 21967,
       "marbre": 0,
-      "cristal": 0,
+      "cristal": 14088,
       "soufre": 0
     },
     {
       "nom": "Marbre2",
       "coordonnees": "[89:20]",
-      "bois": 290773,
+      "bois": 296561,
       "vin": 14457,
-      "marbre": 0,
+      "marbre": 12258,
       "cristal": 0,
       "soufre": 0
     }
