@@ -4,43 +4,43 @@
   "joueur": "El Tercero",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-22T01:00:59",
-  "publie_le": "2026-12-22T19:41:58",
+  "scanne_le": "2026-12-23T01:00:18",
+  "publie_le": "2026-12-23T01:04:53",
   "points_course": null,
   "villes": [
     {
       "nom": "pinard a marcel",
       "coordonnees": "[91:22]",
       "bois": 669005,
-      "vin": 668919,
+      "vin": 668912,
       "marbre": 602461,
       "cristal": 6850,
-      "soufre": 325089
+      "soufre": 330106
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 139392,
-      "vin": 26215,
-      "marbre": 363607,
+      "bois": 143131,
+      "vin": 24799,
+      "marbre": 377129,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 78001,
-      "vin": 43374,
+      "bois": 79287,
+      "vin": 42942,
       "marbre": 4300,
       "cristal": 1730,
-      "soufre": 0
+      "soufre": 5017
     },
     {
       "nom": "Polis",
       "coordonnees": "[87:19]",
-      "bois": 64645,
-      "vin": 10158,
-      "marbre": 133556,
+      "bois": 65793,
+      "vin": 9966,
+      "marbre": 137773,
       "cristal": 530,
       "soufre": 0
     }
