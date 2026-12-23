@@ -5,7 +5,7 @@
   "monde": "Atlas",
   "pays": "en",
   "scanne_le": "2026-12-23T01:00:25",
-  "publie_le": "2026-12-23T01:04:53",
+  "publie_le": "2026-12-23T19:43:25",
   "points_course": null,
   "villes": [
     {
@@ -33,7 +33,7 @@
       "vin": 24457,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 16615
+      "soufre": 0
     },
     {
       "nom": "Cristal1",
@@ -41,7 +41,7 @@
       "bois": 680045,
       "vin": 21967,
       "marbre": 0,
-      "cristal": 14088,
+      "cristal": 0,
       "soufre": 0
     },
     {
@@ -49,7 +49,7 @@
       "coordonnees": "[89:20]",
       "bois": 296561,
       "vin": 14457,
-      "marbre": 12258,
+      "marbre": 0,
       "cristal": 0,
       "soufre": 0
     }
