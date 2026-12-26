@@ -4,44 +4,44 @@
   "joueur": "helmut786",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-25T03:10:41",
-  "publie_le": "2026-12-25T03:12:37",
+  "scanne_le": "2026-12-26T01:02:58",
+  "publie_le": "2026-12-26T01:03:26",
   "points_course": null,
   "villes": [
     {
       "nom": "Brock vin 2",
       "coordonnees": "[91:22]",
-      "bois": 374356,
-      "vin": 148746,
-      "marbre": 150020,
-      "cristal": 55522,
-      "soufre": 89946
+      "bois": 349630,
+      "vin": 146497,
+      "marbre": 139672,
+      "cristal": 52956,
+      "soufre": 84940
     },
     {
       "nom": "Polis",
       "coordonnees": "[89:20]",
-      "bois": 18728,
+      "bois": 24201,
       "vin": 7,
-      "marbre": 13632,
+      "marbre": 9939,
       "cristal": 0,
       "soufre": 0
     },
     {
       "nom": "Polis",
       "coordonnees": "[90:20]",
-      "bois": 10002,
-      "vin": 26341,
+      "bois": 13388,
+      "vin": 25945,
       "marbre": 0,
       "cristal": 0,
-      "soufre": 8070
+      "soufre": 6761
     },
     {
       "nom": "ici",
       "coordonnees": "[94:21]",
-      "bois": 2150,
+      "bois": 2878,
       "vin": 16000,
       "marbre": 0,
-      "cristal": 4139,
+      "cristal": 3465,
       "soufre": 0
     }
   ]
