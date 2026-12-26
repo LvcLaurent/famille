@@ -4,18 +4,63 @@
   "joueur": "Mirror TC",
   "monde": "Atlas",
   "pays": "en",
-  "scanne_le": "2026-12-25T03:01:44",
-  "publie_le": "2026-12-25T03:12:37",
+  "scanne_le": "2026-12-26T01:00:12",
+  "publie_le": "2026-12-26T01:03:26",
   "points_course": null,
   "villes": [
     {
       "nom": "oly",
       "coordonnees": "[91:22]",
-      "bois": 125482,
-      "vin": 99861,
+      "bois": 180998,
+      "vin": 139287,
       "marbre": 37060,
       "cristal": 37060,
       "soufre": 33912
+    },
+    {
+      "nom": "Marcel",
+      "coordonnees": "[92:23]",
+      "bois": 1114241,
+      "vin": 34949,
+      "marbre": 121154,
+      "cristal": 747800,
+      "soufre": 86073
+    },
+    {
+      "nom": "Lerinai",
+      "coordonnees": "[92:23]",
+      "bois": 769338,
+      "vin": 32,
+      "marbre": 37540,
+      "cristal": 459070,
+      "soufre": 37540
+    },
+    {
+      "nom": "brocky",
+      "coordonnees": "[92:23]",
+      "bois": 81569,
+      "vin": 2023,
+      "marbre": 36580,
+      "cristal": 64349,
+      "soufre": 27435
+    },
+    {
+      "nom": "Premium",
+      "coordonnees": "[91:24]",
+      "bois": 575563,
+      "vin": 246417,
+      "marbre": 27076,
+      "cristal": 33710,
+      "soufre": 29460
+    },
+    {
+      "nom": "Marbre",
+      "coordonnees": "[89:20]",
+      "bois": 380223,
+      "vin": 28403,
+      "marbre": 353808,
+      "cristal": 27384,
+      "soufre": 34671
     }
   ]
 }
